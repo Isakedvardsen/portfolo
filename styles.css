@@ -1,0 +1,218 @@
+/* ========================= */
+/* Root Colors */
+/* ========================= */
+:root {
+  --accent-color: #8B4C39;   /* Rustfarge til overskrifter, knapper, borders */
+  --light-bg: #F5EDE1;       /* Lys beige bakgrunnsfarge */
+  --text-dark: #333333;      /* Mørk tekstfarge */
+  --card-bg: #FFFFFF;        /* Hvit bakgrunn for kort/seksjoner */
+}
+
+/* ========================= */
+/* General */
+/* ========================= */
+* {
+  margin: 0;                 /* Fjern standard margin på alle elementer */      
+  padding: 0;                /* Fjern standard padding på alle elementer */
+  box-sizing: border-box;    /* Inkluder padding i elementets bredde */
+  font-family: Arial, sans-serif; /* Standard font */
+}
+
+html {
+  scroll-behavior: smooth;   /* Smooth scroll når du klikker på ankerlenker i menyen */
+}
+
+body {
+  background-color: var(--light-bg); /* Setter bakgrunnsfarge */
+  color: var(--text-dark);           /* Setter tekstfarge */
+  line-height: 1.6;                  /* Avstand mellom linjer */
+}
+
+/* ========================= */
+/* Navbar / Meny */
+/* ========================= */
+.navbar {
+  position: sticky;         /* Holder menyen øverst når du scroller */
+  top: 0;                   /* Fester til toppen */
+  background-color: white;  /* Bakgrunn for navbar */
+  padding: 15px 20px;       /* Innvendig spacing */
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1); /* Lett skygge under navbar */
+  z-index: 100;             /* Sørger for at navbar ligger over innholdet */
+}
+
+.navbar ul {
+  list-style: none;         /* Fjern punktlister */
+  display: flex;            /* Bruk flexbox for horisontal meny */
+  justify-content: center;  /* Sentrer menyen */
+  gap: 30px;                /* Avstand mellom lenkene */
+}
+
+.navbar a {
+  text-decoration: none;    /* Fjern understrek på lenker */
+  color: var(--accent-color); /* Farge på lenker */
+  font-weight: bold;        /* Fet skrift */
+  transition: color 0.2s;   /* Smooth fargeendring når hover */
+}
+
+.navbar a:hover {
+  color: #7A3D33;           /* Endre farge ved hover */
+}
+
+/* ========================= */
+/* Intro Section */
+/* ========================= */
+.intro {
+  background-color: white;  /* Bakgrunn for intro */
+  text-align: center;       /* Sentrer alt innhold */
+  padding: 80px 20px;       /* Innvendig padding */
+}
+
+.profile-pic {
+  width: 180px;             /* Bredde på profilbilde */
+  height: 180px;            /* Høyde på profilbilde */
+  object-fit: cover;        /* Fyll rammen uten å strekkes */
+  border-radius: 50%;       /* Runde hjørner = sirkel */
+  border: 4px solid var(--accent-color); /* Rustfarget ramme */
+  margin-bottom: 20px;      /* Avstand under bildet */
+}
+
+.intro h1 {
+  font-size: 2.6rem;        /* Størrelse på overskrift */
+  color: var(--accent-color); /* Farge */
+  margin-bottom: 12px;      /* Avstand under */
+}
+
+.intro p {
+  max-width: 700px;         /* Maks bredde på tekst */
+  margin: 0 auto 15px;      /* Sentrer teksten og avstand under */
+  font-size: 1.1rem;        /* Litt større tekst */
+}
+
+/* Button */
+.btn {
+  display: inline-block;    /* Gjør den som knapp */
+  background-color: var(--accent-color); /* Bakgrunnsfarge */
+  color: white;             /* Tekstfarge */
+  padding: 12px 28px;       /* Innvendig padding */
+  border-radius: 8px;       /* Runde hjørner */
+  text-decoration: none;    /* Fjern understrek */
+  margin-top: 15px;         /* Avstand fra element over */
+  transition: background-color 0.2s; /* Smooth fargeendring ved hover */
+}
+
+.btn:hover {
+  background-color: #7A3D33; /* Mørkere farge ved hover */
+}
+
+/* ========================= */
+/* Sections (General) */
+/* ========================= */
+section {
+  padding: 70px 20px;       /* Innvendig padding */
+  text-align: center;       /* Sentrer tekst */
+}
+
+h2 {
+  font-size: 2.1rem;        /* Overskrift størrelse */
+  color: var(--accent-color); /* Farge */
+  margin-bottom: 40px;      /* Avstand under */
+}
+
+/* ========================= */
+/* About Section */
+/* ========================= */
+.about {
+  background-color: white;  /* Bakgrunn for "Om meg" */
+}
+
+.about p {
+  max-width: 700px;         /* Maks bredde på tekst */
+  margin: 0 auto 15px;      /* Sentrer tekst og avstand under */
+  font-size: 1.1rem;        /* Tekststørrelse */
+  color: #555555;           /* Litt lysere tekst for bedre lesbarhet */
+}
+
+/* ========================= */
+/* Skills Section */
+/* ========================= */
+.skills {
+  background-color: var(--light-bg); /* Bakgrunn for ferdigheter */
+}
+
+.skill-cards {
+  display: flex;            /* Bruk flexbox for kortene */
+  justify-content: center;  /* Sentrer kortene */
+  gap: 25px;                /* Avstand mellom kortene */
+  flex-wrap: wrap;          /* Flytt kortene ned på små skjermer */
+}
+
+.card {
+  background-color: var(--card-bg); /* Bakgrunn for hvert kort */
+  padding: 28px;           /* Innvendig padding */
+  border-radius: 14px;     /* Runde hjørner */
+  width: 260px;             /* Fast bredde på kort */
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1); /* Lett skygge */
+  transition: transform 0.2s, box-shadow 0.2s; /* Smooth hover effekt */
+}
+
+.card:hover {
+  transform: translateY(-6px); /* Løft opp ved hover */
+  box-shadow: 0 8px 18px rgba(0,0,0,0.15); /* Sterkere skygge ved hover */
+}
+
+.card h3 {
+  color: var(--accent-color); /* Overskrift farge */
+  margin-bottom: 12px;        /* Avstand under */
+}
+
+/* ========================= */
+/* Projects Section */
+/* ========================= */
+.projects {
+  background-color: white;  /* Bakgrunn for prosjekter */
+}
+
+.project-box {
+  max-width: 700px;         /* Maks bredde på prosjektboks */
+  background-color: var(--light-bg); /* Lys bakgrunn */
+  margin: 30px auto;        /* Sentrer og avstand mellom prosjekter */
+  padding: 30px;            /* Innvendig padding */
+  border-radius: 16px;      /* Runde hjørner */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08); /* Lett skygge */
+}
+
+.project-box h3 {
+  color: var(--accent-color); /* Overskrift farge */
+  margin-bottom: 20px;        /* Avstand under */
+}
+
+.project-images {
+  display: flex;            /* Flexbox for bilder */
+  justify-content: center;  /* Sentrer bilder */
+  margin-bottom: 20px;      /* Avstand under */
+}
+
+.project-images img {
+  width: 300px;             /* Bredde på bilde */
+  max-width: 90%;           /* Maksimalt 90% på små skjermer */
+  border-radius: 10px;      /* Runde hjørner */
+  border: 2px solid var(--accent-color); /* Rustfarget ramme */
+}
+
+/* ========================= */
+/* Contact Section */
+/* ========================= */
+.contact {
+  background-color: var(--card-bg); /* Lys bakgrunn */
+  padding: 70px 20px;               /* Innvendig padding */
+  text-align: center;               /* Sentrer tekst */
+}
+
+.contact p {
+  max-width: 600px;      /* Begrens bredden */
+  margin: 0 auto 15px;   /* Sentrer teksten og legg avstand under */
+  font-size: 1.1rem;     /* Tekststørrelse */
+  color: #555555;        /* Litt lysere tekst */
+  word-wrap: break-word; /* Bryt lange ord/linjer */
+}
+
